@@ -1,0 +1,4 @@
+dbuser -root
+dbpassword - Pass@1234
+git token - $hbdjhfjdshjdh
+aws token - dfgushjdjjhjhhgit 
